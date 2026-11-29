@@ -14,6 +14,8 @@ Before we proceed, it's better to quickly see what results we will arrive at.
 2. **COLMAP mesh** - Our benchmark. Go [here](https://github.com/tg24162/Computer-Vision-Project/tree/main/COLMAP_outputs/mvs).
 3. **Custom mesh** - My output. Go [here](https://github.com/tg24162/Computer-Vision-Project/blob/main/results/mesh_and_metrics/poisson_mesh_in_COLMAP.png).
 
+As can be clearly seen, the custom pathway produced a really bloby and uneven mesh whereas COLMAP mesh almost looks real. This is due to the fact that 
+
 In order to run everything, you will need to install COLMAP from [https://colmap.github.io/#install-colmap](https://colmap.github.io/#install-colmap).
 Installing CUDA version is preferred. All the results of this repo were run locally on Windows 11 NVIDIA GeForce RTX 4060 machine.
 
