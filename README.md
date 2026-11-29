@@ -27,5 +27,20 @@ Download [south-building.zip](https://colmap.github.io/datasets.html) and unzip 
 
 ## Setup
 - [Install COLMAP](https://colmap.github.io/#install-colmap). Installing CUDA version is preferred. If on Windows, copy the path where `COLMAP.bat` exists and add it as a path environment variable so that we can access COLMAP in terminal too when required. To open GUI, just run the `bat` file.
-- a
+- Make sure you have a dedicated GPU on your machine. It is required to run the dense reconstruction stages of both the pipelines. If you don't have one, make sure to keep a few hours idle just to see the output!
+- Make a folder where you want to keep the project. Put the above two `.py` files and `requirements.txt` in that folder. Run `pip install -r requirements.txt`. Do make sure that you are using the exact version of PyTorch as mentioned above.
 
+## Generating camera poses and sparse/dense point cloud
+1. Open COLMAP
+2. Click on `Reconstruction > Automatic Reconstruction` from the menu at top. This will open a window. Create a folder where you want to keep the COLMAP outputs and select it as the "workspace" folder. Select the `south-building/images/` folder as the images folder. Tick "Sparse model" and "Dense model" boxes and then click Run.
+3. Wait for 1.5 hours if you have a GPU and for longer if you don't.
+4. The sparse point cloud along with camera estimates will be generated under `[workspace_folder]/sparse/0/`.
+5. The dense point cloud will be `[workspace_folder]/dense/0/fused.ply`.
+6. The mesh will be `[workspace_folder]/dense/0/meshed-poisson.ply`.
+
+Though upon completion, COLMAP shows the final mesh automatically, still in order to import these afresh follow these steps:
+- For sparse point cloud and camera poses: Go to `File > Import model` and select `[workspace_folder]/sparse/0/`
+- For dense point cloud: Go to `File > Import from` and select `[workspace_folder]/dense/0/fused.ply`
+- For mesh: Go to `File > Import model` and select `[workspace_folder]/dense/0/meshed-poisson.ply`
+
+## Running custom pipeline
