@@ -41,6 +41,14 @@ Download [south-building.zip](https://colmap.github.io/datasets.html) and unzip 
 Though upon completion, COLMAP shows the final mesh automatically, still in order to import these afresh follow these steps:
 - For sparse point cloud and camera poses: Go to `File > Import model` and select `[workspace_folder]/sparse/0/`
 - For dense point cloud: Go to `File > Import from` and select `[workspace_folder]/dense/0/fused.ply`
-- For mesh: Go to `File > Import model` and select `[workspace_folder]/dense/0/meshed-poisson.ply`
+- For mesh: Go to `File > Import from` and select `[workspace_folder]/dense/0/meshed-poisson.ply`
 
 ## Running custom pipeline
+1. Open your terminal and navigate to the project folder. Activate a virtual environment as most PyTorch projects work well in that.
+2. Run `colmap image_undistorter --image_path "PATH_TO_south-building/images/" --input_path "[workspace_folder]/sparse/0/" --output_path "CUSTOM_OUTPUT_FOLDER" --output_type COLMAP --max_image_size 2000`
+3. Run `py bounded_plane_sweep.py --images "[CUSTOM_OUTPUT_FOLDER]/images/" --sparse "[CUSTOM_OUTPUT_FOLDER]/sparse/" --output "CUSTOM_RESULTS_FOLDER" --save-intermediate`
+4. Run `py evaluate_and_mesh.py --custom-ply "[CUSTOM_RESULTS_FOLDER]/custom_dense.ply" --colmap-ply "[workspace_folder]/dense/0/fused.ply" --output-dir "CUSTOM_EVALUATION_FOLDER" --mesh`
+
+**Note:** You need to replace the path in `[]` with actual paths.
+
+## Final results
