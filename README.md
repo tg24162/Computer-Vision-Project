@@ -57,5 +57,3 @@ The `CUSTOM_RESULTS_FOLDER` will contain `custom_dense.ply`, the dense point clo
 The `CUSTOM_EVALUATION_FOLDER` will contain `custom_plane_sweep_poisson_mesh.ply` as the mesh and rest of the results and metrics which are [here](https://github.com/tg24162/Computer-Vision-Project/tree/main/results/mesh_and_metrics).
 
 This dense point cloud and the mesh can be imported in a similar manner as above to view the output.
-
-## Results
