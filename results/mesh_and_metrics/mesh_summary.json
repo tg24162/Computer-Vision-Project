@@ -1,0 +1,16 @@
+{
+  "custom": {
+    "vertices": 138556,
+    "triangles": 273758,
+    "poisson_depth": 9,
+    "normal_radius": 0.24348611892287678,
+    "density_trim_fraction": 0.02
+  },
+  "colmap": {
+    "vertices": 64785,
+    "triangles": 128680,
+    "poisson_depth": 9,
+    "normal_radius": 0.24348611892287678,
+    "density_trim_fraction": 0.02
+  }
+}

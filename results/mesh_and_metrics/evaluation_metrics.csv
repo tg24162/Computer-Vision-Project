@@ -1,0 +1,30 @@
+metric,value
+reference,COLMAP dense cloud
+custom,bounded plane-sweep MVS cloud
+reference_point_count_sampled,21585
+custom_point_count_sampled,36320
+tau_world_units,0.121743059
+mean_COLMAP_to_custom,0.042335348
+mean_custom_to_COLMAP,0.096668561
+symmetric_unsquared_chamfer,0.139003909
+reference_bbox_diagonal,18.33374043
+normalized_symmetric_chamfer,0.007581863
+precision_custom_to_COLMAP_at_tau,0.867868943
+recall_COLMAP_to_custom_at_tau,0.960620801
+f_score_at_tau,0.91189241
+f_score_at_half_tau,0.782820545
+f_score_at_twice_tau,0.956453768
+hausdorff_distance,2.310046524
+COLMAP_to_custom_distance_median,0.028757856
+custom_to_COLMAP_distance_median,0.041663823
+COLMAP_to_custom_distance_p95,0.100980653
+custom_to_COLMAP_distance_p95,0.382728552
+,
+,
+voxel_size_world_units,0.06087153
+bbox,
+custom_points_before_common_sampling,115177
+colmap_points_before_common_sampling,7806833
+custom_points_after_common_sampling,36320
+colmap_points_after_common_sampling,21585
+alignment,No ICP; both clouds assumed to share COLMAP world frame.
