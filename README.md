@@ -51,4 +51,6 @@ Though upon completion, COLMAP shows the final mesh automatically, still in orde
 
 **Note:** You need to replace the path in `[]` with actual paths.
 
-## Final results
+## Final and main results
+The `CUSTOM_RESULTS_FOLDER` will contain `custom_dense.ply`, the dense point cloud and `reconstruction_report.json`. \
+The `CUSTOM_EVALUATION_FOLDER` will contain `custom_plane_sweep_poisson_mesh.ply` as the mesh and rest of the results and metrics which are [here](https://github.com/tg24162/Computer-Vision-Project/tree/main/results/mesh_and_metrics).
