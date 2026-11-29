@@ -22,7 +22,9 @@ As can be clearly seen, the custom pathway produced a really bloby and uneven me
 - Python version - 3.13.5
 - PyTorch version - 2.7.1+cu126
 
+## Dataset
+Download [south-building.zip](https://colmap.github.io/datasets.html) and unzip it.
+
 ## Setup
-- [Install COLMAP](https://colmap.github.io/#install-colmap).
-Installing CUDA version is preferred.
+- [Install COLMAP](https://colmap.github.io/#install-colmap). Installing CUDA version is preferred.
 
