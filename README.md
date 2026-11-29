@@ -9,7 +9,9 @@ MVS is the next stage which generates a dense point cloud and then generates a m
 Instead of doing everything from scratch, I used the output of COLMAP's SfM instead of implementing my own and then tried to implement custom Plane Sweep MVS and compare it to the COLMAP's PatchMatch Stereo output. Of course, mine was very bad but I learnt that I need to learn a lot of math in order to truly understand this amazing workflow.
 
 ## Quick glance at the results
-
+Before we proceed, it's better to quickly see what results we will arrive at.
+1. **SfM output** - Same for COLMAP & custom implementation. Red camera poses and the sparse point cloud. Go [here](https://github.com/tg24162/Computer-Vision-Project/blob/main/COLMAP_outputs/sfm/colmap_sfm_output.png).
+2. 
 
 In order to run everything, you will need to install COLMAP from [https://colmap.github.io/#install-colmap](https://colmap.github.io/#install-colmap).
 Installing CUDA version is preferred. All the results of this repo were run locally on Windows 11 NVIDIA GeForce RTX 4060 machine.
