@@ -7,6 +7,7 @@ MVS is the next stage which generates a dense point cloud and then generates a m
 
 ## What I have done
 Instead of doing everything from scratch, I used the output of COLMAP's SfM instead of implementing my own and then tried to implement custom Plane Sweep MVS and compare it to the COLMAP's PatchMatch Stereo output. Of course, mine was very bad but I learnt that I need to learn a lot of math in order to truly understand this amazing workflow.
+It is no doubt that AI was used in a substantial amount to generate and understand code, but it required multiple iterations of trial and errors for the code to work and to generate some valuable output.
 
 ## Quick glance at the results
 Before we proceed, it's better to quickly see what results we will arrive at.
@@ -54,3 +55,7 @@ Though upon completion, COLMAP shows the final mesh automatically, still in orde
 ## Final and main results
 The `CUSTOM_RESULTS_FOLDER` will contain `custom_dense.ply`, the dense point cloud and `reconstruction_report.json`. \
 The `CUSTOM_EVALUATION_FOLDER` will contain `custom_plane_sweep_poisson_mesh.ply` as the mesh and rest of the results and metrics which are [here](https://github.com/tg24162/Computer-Vision-Project/tree/main/results/mesh_and_metrics).
+
+This dense point cloud and the mesh can be imported in a similar manner as above to view the output.
+
+## Results
