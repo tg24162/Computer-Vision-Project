@@ -11,7 +11,8 @@ Instead of doing everything from scratch, I used the output of COLMAP's SfM inst
 ## Quick glance at the results
 Before we proceed, it's better to quickly see what results we will arrive at.
 1. **SfM output** - Same for COLMAP & custom implementation. Red camera poses and the sparse point cloud. Go [here](https://github.com/tg24162/Computer-Vision-Project/blob/main/COLMAP_outputs/sfm/colmap_sfm_output.png).
-2. 
+2. **COLMAP mesh** - Our benchmark. Go [here](https://github.com/tg24162/Computer-Vision-Project/tree/main/COLMAP_outputs/mvs).
+3. **Custom mesh** - My output. Go [here](https://github.com/tg24162/Computer-Vision-Project/blob/main/results/mesh_and_metrics/poisson_mesh_in_COLMAP.png).
 
 In order to run everything, you will need to install COLMAP from [https://colmap.github.io/#install-colmap](https://colmap.github.io/#install-colmap).
 Installing CUDA version is preferred. All the results of this repo were run locally on Windows 11 NVIDIA GeForce RTX 4060 machine.
