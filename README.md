@@ -1,11 +1,11 @@
-# Purpose of the project
+## Purpose of the project
 In the project, we do 3D reconstruction from several 2D images around a building using SfM and MVS with COLMAP as the baseline reference.
 The goal was to prepare a custom 2D-to-3D reconstruction pipeline and compare its results with COLMAP, a popular photogrammetric software used for 3D reconstruction. It uses 2 main components: Structure from Motion (SfM) and Multi-view Stereo (MVS)
 
 SfM estimates camera positions relative to the object of interest and a 3D sparse point cloud of the object itself. It does so by exploiting the geometry from within the overlapping images. \
 MVS is the next stage which generates a dense point cloud and then generates a mesh.
 
-# What I have done
+## What I have done
 Instead of doing everything from scratch, I used the output of COLMAP's SfM instead of implementing my own and then tried to implement custom Plane Sweep MVS and compare it to the COLMAP's PatchMatch Stereo output. Of course, mine was very bad but I learnt that I need to learn a lot of math in order to truly understand this amazing workflow.
 
 ## Quick glance at the results
