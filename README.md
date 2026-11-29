@@ -26,5 +26,6 @@ As can be clearly seen, the custom pathway produced a really bloby and uneven me
 Download [south-building.zip](https://colmap.github.io/datasets.html) and unzip it.
 
 ## Setup
-- [Install COLMAP](https://colmap.github.io/#install-colmap). Installing CUDA version is preferred.
+- [Install COLMAP](https://colmap.github.io/#install-colmap). Installing CUDA version is preferred. If on Windows, copy the path where `COLMAP.bat ` exists and add it as a path environment variable so that we can access COLMAP in terminal too when required. To open GUI, just run the `bat` file.
+- a
 
