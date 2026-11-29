@@ -16,7 +16,13 @@ Before we proceed, it's better to quickly see what results we will arrive at.
 
 As can be clearly seen, the custom pathway produced a really bloby and uneven mesh whereas COLMAP mesh almost looks real. This is due to the fact that my custom mesh contains only ~138K vertices and ~273K faces as opposed to ~14M vertices and ~28M faces in the COLMAP mesh.
 
+## Environment
+- OS - Windows 11
+- dGPU - NVIDIA GeForce RTX 4060
+- Python version - 3.13.5
+- PyTorch version - 2.7.1+cu126
+
 ## Setup
-In order to run everything, you will need to install COLMAP from [https://colmap.github.io/#install-colmap](https://colmap.github.io/#install-colmap).
-Installing CUDA version is preferred. All the results of this repo were run locally on Windows 11 NVIDIA GeForce RTX 4060 machine.
+- [Install COLMAP](https://colmap.github.io/#install-colmap).
+Installing CUDA version is preferred.
 
